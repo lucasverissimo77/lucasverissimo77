@@ -179,9 +179,9 @@ Coleção dos projetos Python concluídos e funcionais.
 
 <td width="50%" valign="top">
 
-### 🌐 HTML — Web Projects
+### 🌐 Documentação - Web Projects
 
-Projetos desenvolvidos durante minha evolução em desenvolvimento Web.
+Exemplos de Documentação para iniciantes usar em atividades
 
 **Stack**
 
@@ -189,8 +189,8 @@ Projetos desenvolvidos durante minha evolução em desenvolvimento Web.
 
 <br>
 
-<a href="https://github.com/lucasverissimo77/HTML_RPS">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-39FF14?style=for-the-badge&logo=github&logoColor=050816" alt="View HTML Projects"/>
+<a href="https://github.com/lucasverissimo77/Documentos">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-39FF14?style=for-the-badge&logo=github&logoColor=050816" alt="View Documents projects"/>
 </a>
 
 </td>
