@@ -214,6 +214,26 @@ Projeto focado em aprender uma nova linguagem com e-book e lista de exercicios p
 </td>
 
 </tr>
+
+
+### DB & SQL
+
+Projeto focado em aprender uma nova linguagem (Linguagem de Consulta) com e-book e lista de exercicios para iniciantes, intermediarios e Profissionais
+
+**Stack**
+
+`Banco de Dados e SQL`
+
+<br>
+<a href="https://github.com/lucasverissimo77/Banco-de-Dados">
+<!--<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-FF00FF?style=for-the-badge&logo=github&logoColor=white" alt="Project in development"/>-->
+<img src="https://img.shields.io/badge/VIEW_PROJECT-39FF14?style=for-the-badge&logo=github&logoColor=FFCC54" alt="Veja os projetos de sql e banco de dados"/>
+</a>
+
+</td>
+
+</tr>
+
 </table>
 
 ---
