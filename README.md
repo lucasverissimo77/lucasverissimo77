@@ -177,6 +177,35 @@ Iniciativa de desenvolvimento web voltada à criação de sites modernos, respon
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🔐 Cybersecurity
+
+Repositório dedicado aos meus estudos de cibersegurança.
+
+**Área:** `Cybersecurity`
+
+<a href="https://github.com/lucasverissimo77/CYBERSECURITY">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🐙 Git & GitHub
+
+Repositório dedicado aos meus estudos de Git e GitHub.
+
+**Tecnologias:** `Git` `GitHub`
+
+<a href="https://github.com/lucasverissimo77/Git-GitHub">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
 </table>
 
 ### `// OTHER DEVELOPMENT PROJECTS`
